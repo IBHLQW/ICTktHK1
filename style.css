@@ -1,0 +1,67 @@
+/* style.css - Dark mode recipe page styles */
+body {
+    background-color: #1a1a2e;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #ecf0f1;
+    text-align: center;
+}
+
+p {
+    color: #bdc3c7;
+    font-size: 18px;
+}
+
+#Title {
+    font-size: 2rem;
+    color: #3498db;
+    margin-bottom: 0.5rem;
+    text-align: center;
+    border-bottom: 3px solid #3498db;
+    padding-bottom: 0.5rem;
+}
+
+#description {
+    margin-bottom: 1.25rem;
+    color: #ecf0f1;
+    border-left: 4px solid #3498db;
+    padding-left: 1rem;
+}
+
+p1, p2, p3, p4 {
+    display: block;
+    max-width: 720px;
+    margin: 0.9rem 0;
+    line-height: 1.6;
+    color: #ecf0f1;
+    border: 1px solid #34495e;
+    padding: 0.75rem;
+    border-radius: 4px;
+    background-color: #16213e;
+}
+
+.Ingredient, .Instructions, .Notes {
+    font-weight: bold;
+    margin-top: 1.25rem;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+    color: #ecf0f1;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 0.5rem;
+}
+
+#ingredients-table th,
+#ingredients-table td {
+    padding: 0.75rem;
+    color: #ecf0f1;
+    border: 1px solid #34495e;
+    background-color: #16213e;
+}
+
+#ingredients-table th {
+    background-color: #3498db;
+    color: #fff;
+    border: 1px solid #2980b9;
+}
